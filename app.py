@@ -236,7 +236,7 @@ def get_boxes_from_prediction(model_output):
     print(logits[:, :len(input_ids)])
     boxes = model_output["pred_boxes"][0]
 
-    # [pos_neg_split_idx] is the index of the first occurence of the "." separating token.
+    # [pos_neg_split_idx] is the index of the first occurrence of the "." separating token.
     for idx in range(len(input_ids)):
         token = input_ids[idx]
         if token == 1012:
